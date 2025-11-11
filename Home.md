@@ -21,3 +21,26 @@ If the template has **Can Lock** enabled, there is additional setup to be aware 
 > **NOTE**: If a locked tooltip is not behaving correctly (ie. closing when it shouldn't, or nested tooltip triggers not working) then this is most likely caused by one or more of the UI elements in the template having its **Mouse > Filter** set to `Stop`, and interfering with the mouse signals.
 
 ## Tooltip Triggers
+### Overview
+The **Tooltip Trigger** is used to set the positioning and content of tooltips. It is attached to the node you want to trigger a tooltip when moused over.
+
+Tooltip Triggers work with the **Tooltip Manager** to instantiate a new tooltip and position it according to the settings on the Tooltip Trigger. The content defined in **Tooltip Strings** is then passed to the **Tooltip Template** to be set on its `RichTextLabel(s)`.
+
+### 2D Nodes
+For Node2D tooltips, the **Tooltip Trigger** script must be attached to a node that inherits from **CollisionObject2D**, such as **StaticBody2D**.
+
+**CollisionObject2D > Input > Pickable** must be `true` for tooltips to trigger.
+
+### 3D Nodes
+For Node3D tooltips, the **Tooltip Trigger** script must be attached to a node that inherits from **CollisionObject3D**, such as **StaticBody3D**.
+
+When using a **SubViewport** to display 3D objects in the UI, **Viewport > Physics > Object Picking** must be `true` for tooltips to trigger.
+
+### RichTextLabel Nodes
+Tooltip Triggers on RichTextLabels are set up differently from other nodes. The BBCode meta tag `[tooltip]` (actually substituted for Godot's `[url]`) and its related signals (`meta_hover_started` and `meta_hover_ended`) are used to trigger the tooltip on the tag's enclosed text.
+
+With a **Tooltip Trigger** attached, tooltips are actually triggered in a BBCode enabled RichtextLabel's **Text** like so: `This [tooltip=my_unique_id]text link[/tooltip] opens a tooltip.` You can use the `[tooltip]` tag multiple times in one RichTextLabel, and also put it around the `[img]` tag.
+
+A RichTextLabel trigger's **Tooltip Strings** are not used. Instead, the string content of the tooltip to trigger are set in a dictionary in the `tooltip_link_data.gd` script. The unique ID set in the [tooltip] BBCode tag determines which strings in the dictionary to use.
+
+> **NOTE**: See `text_links_example_scene.tscn` for further reference.
