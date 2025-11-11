@@ -6,7 +6,7 @@
 ### Overview
 The **Tooltip Template** is a `.tscn` object that defines the layout and appearance of tooltips.
 
-Tooltip Templates must be located in the directory path assigned to `Tooltip Template Dir Path` on the **Tooltip Settings** resource. There must not be any Objects or Resources in the directory other than the Tooltip Templates.
+Tooltip Templates must be located in the directory path assigned to `Tooltip Template Dir Path` on the **Tooltip Settings** resource.
 
 The first template in the directory is the default template, used when `Tooltip Template Path` on a **Tooltip Trigger** is empty. The default template in **tooltips_pro/examples/tooltip_templates** has an exclamation mark at the beginning of its name so that it is listed first.
 
