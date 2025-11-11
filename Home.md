@@ -1,6 +1,30 @@
 ## Installation
+After enabling the plugin in your Godot project, you must reload the editor using **Project > Reload Current Project**, so that the **Input Map** refreshes correctly.
+
+The `res:\addons\tooltips_pro\examples` folder is not required, but it's strongly recommended that you keep it for reference.
+
+There are optional features (see example scenes for their function) that can be disabled by removing their Action from the **Input Map**:
+* **Tooltip Pinning**: `pin_tooltip`
+* **Tooltip Dismissing**: `dismiss_tooltip` 
 
 ## My First Tooltip
+### Create the Tooltip Template
+1. Create a folder in the project root (`res://`) named `my_tooltip_templates` and copy that path. In `res://addons/tooltips_pro/resources/tooltip_settings.tres`, paste that path into **Templates > Tooltip Template Dir Path**.
+2. In `res://my_tooltip_templates/`, create a new **User Interface** scene named `first_tooltip_template`.
+3. Attach the `tooltip_template.gd` script to the root Control node named `FirstTooltipTemplate`.
+4. Change the root node to a Panel Container using **Change Type...**, then create a RichTextLabel child node.
+5. On the RichTextLabel, enable **Fit Content** and set **Autowrap Mode** to `Off`. Set **Control > Mouse > Filter** to `Ignore`.
+6. Select the FirstTooltipTemplate root node and disable **Can Lock**. Drag the RichTextLabel to **Content Labels** (or manually create a new **Content Labels** array element and select the RichTextLabel with Tooltip Trigger attached.)
+
+### Create the Tooltip Trigger
+1. Create a new **User Interface** scene.
+2. Add a **Button** Child Node to the Control root and move it to the center of the window.
+3. Attach the `tooltip_trigger.gd` script to the **Button**.
+4. In the inspector for the **Button**, set the **Tooltip Template Path** to `res://my_tooltip_templates/first_tooltip_template.tscn`
+5. Optional: Set **Layout > Origin** to `Mouse Position Follow`.
+6. Create a new element in the **Content > Tooltip Strings** array. Write in `This is a tooltip.`
+7. Run the scene and mouse over the button.
+8. Have fun designing beautiful tooltip templates using Godot's UI system, and exploring the different positioning settings on the Tooltip Trigger!
 
 ## Tooltip Templates
 ### Overview
