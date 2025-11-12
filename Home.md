@@ -33,7 +33,7 @@ Tooltip Templates must be located in the directory path assigned to `Tooltip Tem
 The first template in the directory is the default template, used when `Tooltip Template Path` on a **Tooltip Trigger** is empty. The default template in **tooltips_pro/examples/tooltip_templates** has an exclamation mark at the beginning of its name so that it is listed first.
 
 ### Template Structure
-At its simplest, a Tooltip Template is composed of two parts: A root `Control` node with `tooltip_template.tscn` attached, and a `RichTextLabel` child for the content of the tooltip. 
+At its simplest, a Tooltip Template is composed of two parts: A root `Control` node with `tooltip_template.gd` attached, and a `RichTextLabel` child for the content of the tooltip. 
 
 If the template has **Can Lock** enabled, there is additional setup to be aware of that will allow the automatically connected `mouse_entered` and `mouse_exited` signals to work as expected. 
 * The root `Control` node **Mouse > Filter** parameter is automatically toggled between `Ignore` and `Stop` based on the **Lock State**.
