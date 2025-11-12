@@ -1,3 +1,5 @@
+After reading this page, the best way to learn the fundamentals is to explore the example scenes included in the plugin, along with the in-editor documentation (accessible as tooltips on properties in the inspector).
+
 ## Installation
 After enabling the plugin in your Godot project, you must reload the editor using **Project > Reload Current Project**, so that the **Input Map** refreshes correctly.
 
