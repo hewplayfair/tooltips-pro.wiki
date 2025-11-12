@@ -20,11 +20,9 @@ There are optional features (see example scenes for their function) that can be 
 1. Create a new **User Interface** scene.
 2. Add a **Button** Child Node to the Control root and move it to the center of the window.
 3. Attach the `tooltip_trigger.gd` script to the **Button**.
-4. In the inspector for the **Button**, set the **Tooltip Template Path** to `res://my_tooltip_templates/first_tooltip_template.tscn`
-5. Optional: Set **Layout > Origin** to `Mouse Position Follow`.
-6. Create a new element in the **Content > Tooltip Strings** array. Write in `This is a tooltip.`
-7. Run the scene and mouse over the button.
-8. Have fun designing beautiful tooltip templates using Godot's UI system, and exploring the different positioning settings on the Tooltip Trigger!
+4. Create a new element in the **Content > Tooltip Strings** array. Write in `This is a tooltip.`
+5. Run the scene and mouse over the button to trigger the tooltip.
+6. Have fun designing beautiful tooltip templates using Godot's UI system, and exploring the different positioning settings on the Tooltip Trigger!
 
 ## Tooltip Templates
 ### Overview
