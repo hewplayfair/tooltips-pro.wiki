@@ -63,6 +63,6 @@ Tooltip Triggers on RichTextLabels are set up differently from other nodes. The 
 
 With a **Tooltip Trigger** attached, tooltips are triggered in a BBCode enabled RichtextLabel's **Text** like so: `This [tooltip=my_unique_id]text link[/tooltip] opens a tooltip.` You can use the `[tooltip]` tag multiple times in one RichTextLabel, and also put it around the `[img]` tag.
 
-A RichTextLabel trigger's **Tooltip Strings** are not used. Instead, the string content of the tooltip to trigger are set in a dictionary in the `tooltip_link_data.gd` script. The unique ID set in the [tooltip] BBCode tag determines which strings in the dictionary to use.
+A RichTextLabel trigger's **Tooltip Strings** are not used. Instead, the string content of the tooltip are set in a dictionary in the `tooltip_link_data.gd` script. The unique ID set in the [tooltip] BBCode tag determines which strings in the dictionary to use.
 
 > **NOTE**: See `text_links_example_scene.tscn` for further reference.
