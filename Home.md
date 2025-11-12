@@ -61,7 +61,7 @@ When using a **SubViewport** to display 3D objects in the UI, **Viewport > Physi
 ### RichTextLabel Nodes
 Tooltip Triggers on RichTextLabels are set up differently from other nodes. The BBCode meta tag `[tooltip]` (actually substituted for Godot's `[url]`) and its related signals (`meta_hover_started` and `meta_hover_ended`) are used to trigger the tooltip on the tag's enclosed text.
 
-With a **Tooltip Trigger** attached, tooltips are actually triggered in a BBCode enabled RichtextLabel's **Text** like so: `This [tooltip=my_unique_id]text link[/tooltip] opens a tooltip.` You can use the `[tooltip]` tag multiple times in one RichTextLabel, and also put it around the `[img]` tag.
+With a **Tooltip Trigger** attached, tooltips are triggered in a BBCode enabled RichtextLabel's **Text** like so: `This [tooltip=my_unique_id]text link[/tooltip] opens a tooltip.` You can use the `[tooltip]` tag multiple times in one RichTextLabel, and also put it around the `[img]` tag.
 
 A RichTextLabel trigger's **Tooltip Strings** are not used. Instead, the string content of the tooltip to trigger are set in a dictionary in the `tooltip_link_data.gd` script. The unique ID set in the [tooltip] BBCode tag determines which strings in the dictionary to use.
 
